@@ -1,5 +1,4 @@
-# Local preferences and test data
-ws_tester_config.json
+# Local logs and captures
 *.log
 *.har
 *.pcap

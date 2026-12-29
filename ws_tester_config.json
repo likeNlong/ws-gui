@@ -1,0 +1,12 @@
+{
+  "ui_family": "Microsoft YaHei UI",
+  "mono_family": "Consolas",
+  "ui_size": 20,
+  "label_size": 20,
+  "btn_size": 20,
+  "mono_size": 21,
+  "log_size": 20,
+  "log_position": "right",
+  "window_geometry": "2102x1050+147+147",
+  "sash_pos": 1014
+}
